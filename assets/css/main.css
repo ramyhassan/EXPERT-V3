@@ -1998,3 +1998,39 @@ section,
   aspect-ratio: 4 / 3;
   object-fit: cover;
 }
+
+/* Phone numbers and emails are links, but must look exactly like plain text */
+.topbar .contact-info a,
+.footer .footer-contact a,
+.contact .info-item a,
+.faq .faq-content a {
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-decoration: none;
+}
+
+.topbar .contact-info a:hover,
+.footer .footer-contact a:hover,
+.contact .info-item a:hover,
+.faq .faq-content a:hover {
+  color: var(--accent-color);
+  text-decoration: underline;
+}
+
+/* Footer phone and email lines: same size, weight and font, on every screen */
+.footer .footer-contact p,
+.footer .footer-contact p a,
+.footer .footer-contact p span {
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+}
+
+.footer .footer-contact p strong {
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 21px;
+}
